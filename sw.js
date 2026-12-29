@@ -1,4 +1,4 @@
-const C = 'bola8-v5';
+const C = 'bola8-v6';
 const ASSETS = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
